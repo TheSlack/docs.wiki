@@ -12,7 +12,7 @@ The following people have admin rights in the Slack. They are the people to talk
 
 * You are expected to adhere to the [Code of Conduct](#code-of-conduct). 
 * You can invite new people to the Slack! You don't need to ask permission, but please consider whether the person will adhere to the [Code of Conduct](#code-of-conduct) before inviting them.
-* You must set an avatar image! It doesn't need to be a photo of you, but @judy2k hates plaid.
+* You must set an avatar image! It doesn't need to be a photo of you, but @judy2k hates generic avatars.
 
 ## Code of Conduct
 
@@ -21,7 +21,7 @@ The following people have admin rights in the Slack. They are the people to talk
 We do not have many rules, but they are:
 
 * **Be nice**
-* Conversations in certain channels, especially #jobs and #mental-health, are private and sensitive, and are not to be shared outside of the Slack, and only carefully outside of the channel itself. Members should be careful about sharing anything from the Slack which should be considered privileged information.
+* Conversations in certain channels, especially #jobs, #work and #mental-health, are private and sensitive, and are not to be shared outside of the Slack, and only carefully outside of the channel itself. Members should be careful about sharing anything from the Slack which should be considered privileged information.
 
 Not being nice could include:
 
